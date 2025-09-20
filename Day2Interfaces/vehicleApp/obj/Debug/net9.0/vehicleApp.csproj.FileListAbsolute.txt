@@ -1,0 +1,14 @@
+D:\Coding\CSharp\midTermDay2\vehicleApp\bin\Debug\net9.0\vehicleApp.exe
+D:\Coding\CSharp\midTermDay2\vehicleApp\bin\Debug\net9.0\vehicleApp.deps.json
+D:\Coding\CSharp\midTermDay2\vehicleApp\bin\Debug\net9.0\vehicleApp.runtimeconfig.json
+D:\Coding\CSharp\midTermDay2\vehicleApp\bin\Debug\net9.0\vehicleApp.dll
+D:\Coding\CSharp\midTermDay2\vehicleApp\bin\Debug\net9.0\vehicleApp.pdb
+D:\Coding\CSharp\midTermDay2\vehicleApp\obj\Debug\net9.0\vehicleApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Coding\CSharp\midTermDay2\vehicleApp\obj\Debug\net9.0\vehicleApp.AssemblyInfoInputs.cache
+D:\Coding\CSharp\midTermDay2\vehicleApp\obj\Debug\net9.0\vehicleApp.AssemblyInfo.cs
+D:\Coding\CSharp\midTermDay2\vehicleApp\obj\Debug\net9.0\vehicleApp.csproj.CoreCompileInputs.cache
+D:\Coding\CSharp\midTermDay2\vehicleApp\obj\Debug\net9.0\vehicleApp.dll
+D:\Coding\CSharp\midTermDay2\vehicleApp\obj\Debug\net9.0\refint\vehicleApp.dll
+D:\Coding\CSharp\midTermDay2\vehicleApp\obj\Debug\net9.0\vehicleApp.pdb
+D:\Coding\CSharp\midTermDay2\vehicleApp\obj\Debug\net9.0\vehicleApp.genruntimeconfig.cache
+D:\Coding\CSharp\midTermDay2\vehicleApp\obj\Debug\net9.0\ref\vehicleApp.dll
